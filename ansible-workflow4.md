@@ -1,0 +1,3 @@
+_This workflow only runs one playbook which is used to update the RPMs. The value of the RPM is updated in the infra-repo. This play obtains the value by talking to the repository and then uses the 'bigip_lx_package' module to update the RPM on the BIG-IPs to the new RPM in the infra-repo (It uploads and installs the RPM)._
+
+![](https://github.com/arunhotra/onboard-bigip/blob/master/images/ansible/Workflow4/update-as3-rpm.png)
